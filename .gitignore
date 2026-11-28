@@ -1,0 +1,15 @@
+.env
+.env.*
+**/firebase-debug.log
+**/*-debug-token*
+**/local-assertions.json
+**/my-local-nonsecret-assertions.json
+**/local/
+**/*.private.json
+**/firebase-web-config*.json
+**/operator-cloud-consent*.json
+runtime/state/**
+!runtime/state/jury-default/.gitkeep
+.DS_Store
+Thumbs.db
+verification/

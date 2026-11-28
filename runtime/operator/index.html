@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OutageAtlas · Operador (loopback)</title>
+  <link rel="stylesheet" href="/operator/setup.css"/>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Operador · configuración local</h1>
+      <p class="lead">Solo <code>127.0.0.1:8126</code>. Los secretos no salen de tu equipo ni se guardan en el repo.</p>
+      <p><a href="/">Producto</a> · <a href="/integrated/">LOCAL_07 integrado</a></p>
+    </header>
+
+    <section id="status" aria-live="polite"></section>
+
+    <section>
+      <h2>Firebase + App Check (debug)</h2>
+      <label>Importar <code>firebaseConfig</code> (Project settings → Your apps → Web → «Config»)
+        <textarea id="firebase-snippet" rows="4" placeholder='{"apiKey":"AIza…","authDomain":"…","projectId":"outageatlas-dev","appId":"1:…:web:…",…}' spellcheck="false" autocomplete="off"></textarea>
+      </label>
+      <button id="import-snippet" type="button">Rellenar formulario desde JSON</button>
+      <form id="firebase-form">
+        <label>Project ID <input id="projectId" value="outageatlas-dev" required maxlength="30"/></label>
+        <label>Web app ID <input id="appId" required autocomplete="off" maxlength="200" placeholder="1:…:web:… (Firebase → Your apps → Web)"/></label>
+        <label>Web API key <input id="apiKey" type="password" required autocomplete="off" maxlength="200"/></label>
+        <label>Proveedor <input value="debug" id="provider" readonly/></label>
+        <label>Etiqueta token consola <input id="debugLabel" value="Mi Token" maxlength="80"/></label>
+        <label>Debug token (UUID) <input id="debugToken" type="password" required autocomplete="off" maxlength="36" spellcheck="false"/></label>
+        <label class="check"><input id="sparkConfirmed" type="checkbox" required/> Confirmo Spark sin facturación y token <strong>Mi Token</strong> en esta app.</label>
+        <button type="submit">Guardar y verificar offline</button>
+        <button id="fix-swap" type="button" hidden>Corregir campos intercambiados</button>
+        <button id="diagnose-offline" type="button">Diagnóstico offline App Check 400</button>
+      </form>
+      <p id="verify-result" role="status"></p>
+      <h3>INVALID_ARGUMENT — causa (sin secretos)</h3>
+      <pre id="diag-panel" aria-live="polite"></pre>
+    </section>
+
+    <section>
+      <h2>Prueba cloud sintética (una vez)</h2>
+      <p>No hay red hasta que pulses autorizar. Packet consentimiento <code>-02</code>. Requiere PASS_LOCAL.</p>
+      <button id="cloud-once" type="button">Autorizar prueba cloud sintética una vez</button>
+      <button id="run-cloud-once" type="button" disabled>Ejecutar intercambio App Check (una vez)</button>
+      <p id="cloud-result" role="status"></p>
+    </section>
+
+    <section>
+      <h2>LOCAL_07 · autorización directa</h2>
+      <p>Tras verificación offline PASS, habilita el grupo <code>diagnostic</code> en slot aislado activo <code>fa5e0dca</code> (histórico <code>78bc4fa9</code> preservado en 8127).</p>
+      <label class="check"><input id="local07Confirm" type="checkbox"/> Autorizo repetición auténtica DIAG_LOCAL_07 bajo <code>POLICY_DIRECT_OPERATOR_AUTHORIZATION</code>.</label>
+      <button id="enable-local07" type="button">Habilitar LOCAL_07</button>
+      <p id="local07-result" role="status"></p>
+      <p class="actions"><a id="local07-run" class="button" href="/integrated/">Abrir ejecución DIAG_LOCAL_07</a></p>
+    </section>
+  </main>
+  <script type="module" src="/operator/setup.mjs"></script>
+</body>
+</html>

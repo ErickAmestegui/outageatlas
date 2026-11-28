@@ -1,0 +1,22 @@
+{
+  "build": "oa-evidence-p05-semantic-integrated-20261127-1",
+  "port": 8129,
+  "workApproved": false,
+  "userAuthorized": false,
+  "groups": {
+    "diagnostic": {
+      "ids": [
+        "DIAG_LOCAL_07"
+      ],
+      "limit": 1
+    },
+    "generalization": {
+      "ids": [
+        "GEN_SCOPE",
+        "GEN_UNSUPPORTED"
+      ],
+      "limit": 2
+    }
+  },
+  "historicalLot": "READ_ONLY_STOPPED_NOT_REARMED"
+}

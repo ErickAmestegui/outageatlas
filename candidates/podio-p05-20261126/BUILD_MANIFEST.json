@@ -1,0 +1,129 @@
+{
+  "build": "oa-evidence-podio-p05-20261126-1",
+  "files": {
+    "ai.mjs": {
+      "sha256": "5c5c0bc47869ac968f9b846e9f5980e66b94bbf816d2388406e53fba04bb01b5",
+      "bytes": 39464
+    },
+    "app.mjs": {
+      "sha256": "33341ed31abdf8dbae9a9a30343021645bc095910788f5c89379606574a0aafe",
+      "bytes": 57886
+    },
+    "CLOUD_APPCHECK_SPARK_CHECKLIST.md": {
+      "sha256": "32f8509558f1bbf5d44f33eee577be6d782d7104a96d8162247c288b25fe6e73",
+      "bytes": 1604
+    },
+    "context-budget.mjs": {
+      "sha256": "c8f1d606fadd4fc9ac413f9b4b520c8278eae3fda55368b2bb81a1db8eed021b",
+      "bytes": 6780
+    },
+    "core.mjs": {
+      "sha256": "12e62a5872eb39b6a6286a2d829fe77373c014cd7a530721997197da31903c1e",
+      "bytes": 23567
+    },
+    "decision-impact.mjs": {
+      "sha256": "530a6979d73b572c9befb8938f1eed25f4daad66673a4f2aaf48a88ad28e8bcb",
+      "bytes": 1612
+    },
+    "directed-integration.test.mjs": {
+      "sha256": "c2e53ccea9fe4a5839b5cc20883d28441e85d1b1d6e08bd5bd5b56114f9b0edc",
+      "bytes": 2264
+    },
+    "execution-gate.mjs": {
+      "sha256": "98a85d82ef123200222766cb456f17a670187684a6a9b4567df414c2ca9d293c",
+      "bytes": 585
+    },
+    "fixtures/ci01-a-golden-terminal.json": {
+      "sha256": "5aaa2bbc1fe6c955596ec1491e80f0bb55addabbfbf731c51f006207aefd3847",
+      "bytes": 4137
+    },
+    "fixtures/firebase-ai-reference.json": {
+      "sha256": "d989202703f7bd70849a56b52aaf58e6f0d9e7c792647bdde19eb26fb8dff2b1",
+      "bytes": 42264
+    },
+    "fixtures/firebase-device-official.json": {
+      "sha256": "cd87027bfe94be89f793807bf3a63ea961bb7b00de883d3a540515d0368c138b",
+      "bytes": 4568
+    },
+    "focused.test.mjs": {
+      "sha256": "61acde0daf39deda72f8e36fe25941eafc69b2685e6fa2e681cf55bcb0a813bf",
+      "bytes": 16906
+    },
+    "index.html": {
+      "sha256": "0951bbad8719195a781899584110b8b4c9beea959c5e73347e623b9f959c5f3c",
+      "bytes": 23158
+    },
+    "INTEGRATION_P04.md": {
+      "sha256": "2a930f646c7d6ce1d301105994a85a1415bf621fc4674cecc0ca3c0188327420",
+      "bytes": 2305
+    },
+    "LICENSE": {
+      "sha256": "14288de07a7b2383396c0c76977df40dc905e0ea960da6bfb87eeb9ec78dbda1",
+      "bytes": 1081
+    },
+    "p03.test.mjs": {
+      "sha256": "b395c4c5fb9a8628e6be655644806111f42b42396872d881d4339f50cdefbb76",
+      "bytes": 10967
+    },
+    "p04.test.mjs": {
+      "sha256": "baf5425ffe93f599a07da0de6d87222a3af351d1815303e2d02fb68f5b6e6a44",
+      "bytes": 11152
+    },
+    "p05.test.mjs": {
+      "sha256": "c848ae219d25d8ea60c81211768c567a81fd4a74ca7a8d28c478c038dd87d761",
+      "bytes": 2576
+    },
+    "presentation.mjs": {
+      "sha256": "0a2647417d7348971789b5da20208c5dfb67f0c714a4fcbf2be88b4263232f85",
+      "bytes": 10439
+    },
+    "qa/official-device-double.mjs": {
+      "sha256": "d952736ef1e5f3117fdddc1e12d2b0906935387471b0faf3550cef46c88c79c3",
+      "bytes": 3495
+    },
+    "qa/verify-product.mjs": {
+      "sha256": "27d000190f3f9b0ba86b3858a4612f99f056da826937d7b358117e7d048403f4",
+      "bytes": 12370
+    },
+    "qa/verify-runtime.mjs": {
+      "sha256": "cbfeeb84c8bfef299d0115dc5e55f51e40ec9d00f5cee396f8b8813589b9380c",
+      "bytes": 9386
+    },
+    "README.md": {
+      "sha256": "e293dba3648433aca782ea4385818c04882f0a9b17ef60fa436c19a26095932a",
+      "bytes": 3689
+    },
+    "review-delta.mjs": {
+      "sha256": "c16b2201df8e3205b20b6b634e5339e618a6ef630e0db7566d7f04a562a26865",
+      "bytes": 953
+    },
+    "runtime-golden.mjs": {
+      "sha256": "affc2ffbe022aa7855c910dacdcbea0a234c99982774949b2f8a8682ce758592",
+      "bytes": 2667
+    },
+    "serve.mjs": {
+      "sha256": "4571c15f4f74a5c81258b12381d7fe9f0566772247c4455b750fb569cfd89534",
+      "bytes": 3219
+    },
+    "store.mjs": {
+      "sha256": "45ded40905ecfd07b30784675214445cbf7b92dd30f259b1d032f236fc00d01d",
+      "bytes": 4297
+    },
+    "styles.css": {
+      "sha256": "342fcef731058c1e70fcf889a086d5ae2804c634590d9b945f2f4fa66ac0e087",
+      "bytes": 25265
+    },
+    "sw.js": {
+      "sha256": "41250b26b2ba55ff2c2826cf464f494861f0427eb6f5e5f265f312541d677ce7",
+      "bytes": 9660
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "sha256": "b3e1316ad621073f329710c0ddc51d11eb4da816dc7cf22f6a4e673a040e2d28",
+      "bytes": 1011
+    },
+    "transport-policy.mjs": {
+      "sha256": "220f8edcd86cba3b6f1901fbec8759ae21c547850dfb44af6f62b2ed83d78349",
+      "bytes": 7579
+    }
+  }
+}

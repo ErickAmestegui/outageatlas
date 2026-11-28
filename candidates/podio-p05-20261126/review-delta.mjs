@@ -1,0 +1,4 @@
+import {OUTCOMES} from './core.mjs';
+const labels={family:'Family',target:'Exact target',protocol:'Protocol',port:'Documented port',queryType:'DNS type',outcome:'Observed result',httpStatus:'HTTP status',source:'Source',context:'Context',observedAt:'Observation time (UTC)',note:'Evidence note',hypothesis:'Operator hypothesis',comparisonAvailable:'Approved comparison',ownerAvailable:'Owner evidence'};
+const display=x=>x===null||x===undefined||x===''?'Not supplied':typeof x==='boolean'?(x?'Available':'Not available'):String(x);
+export function observationChanges(previous,draft){if(!previous)return [];return Object.entries(labels).filter(([k])=>!Object.is(previous[k],draft[k])).map(([field,label])=>({field,label,before:field==='outcome'?OUTCOMES[previous.family]?.[previous[field]]??display(previous[field]):display(previous[field]),after:field==='outcome'?OUTCOMES[draft.family]?.[draft[field]]??display(draft[field]):display(draft[field])}));}

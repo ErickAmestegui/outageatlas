@@ -1,0 +1,178 @@
+{
+  "kind": "RECEIPT",
+  "runId": "CI01-A-MANUAL-20261124-02",
+  "build": "oa-evidence-context-integration-20261123-ci01",
+  "chrome": "158.0.8127.88",
+  "at": "2026-11-26T05:33:59.868Z",
+  "elapsedMs": 19641.8,
+  "receipt": {
+    "version": 3,
+    "build": "oa-evidence-context-integration-20261123-ci01",
+    "requestId": "1798d9db-125a-4057-8e03-b582e5c96d1b",
+    "stage": "private",
+    "origin": "on_device",
+    "code": "ACCEPTED",
+    "revision": 1,
+    "scenarioId": null,
+    "catalogId": "PEDIR_DATOS",
+    "requiredEvidenceIds": [
+      "SCOPED_OBSERVATION"
+    ],
+    "at": "2026-11-26T05:34:19.504Z",
+    "lifecycle": {
+      "state": "accepted",
+      "controllerBuild": "oa-evidence-context-integration-20261123-ci01",
+      "originKind": "known",
+      "originType": "string",
+      "originLength": 9,
+      "originDigest": null,
+      "failureCode": null,
+      "persistence": "stored",
+      "events": [
+        {
+          "state": "started",
+          "at": "2026-11-26T05:34:01.039Z"
+        },
+        {
+          "state": "preflight",
+          "at": "2026-11-26T05:34:01.039Z"
+        },
+        {
+          "state": "preflight",
+          "at": "2026-11-26T05:34:01.040Z"
+        },
+        {
+          "state": "generating",
+          "at": "2026-11-26T05:34:10.368Z"
+        },
+        {
+          "state": "validating",
+          "at": "2026-11-26T05:34:19.496Z"
+        },
+        {
+          "state": "validating",
+          "at": "2026-11-26T05:34:19.497Z"
+        },
+        {
+          "state": "uncertain",
+          "at": "2026-11-26T05:34:19.500Z"
+        },
+        {
+          "state": "persisting",
+          "at": "2026-11-26T05:34:19.501Z"
+        },
+        {
+          "state": "finalizing",
+          "at": "2026-11-26T05:34:19.503Z"
+        },
+        {
+          "state": "finalizing",
+          "at": "2026-11-26T05:34:19.503Z"
+        },
+        {
+          "state": "accepted",
+          "at": "2026-11-26T05:34:19.504Z"
+        }
+      ]
+    }
+  },
+  "diagnostic": {
+    "version": 1,
+    "build": "oa-evidence-context-integration-20261123-ci01",
+    "requestId": "1798d9db-125a-4057-8e03-b582e5c96d1b",
+    "stage": "private",
+    "sequence": 15,
+    "underlying": "fulfilled",
+    "origin": "on_device",
+    "budget": {
+      "capacity": 9216,
+      "usage": 0,
+      "measured": 1120,
+      "plain": 1120,
+      "reserve": 512,
+      "complete": true,
+      "mode": "explicit-schema-v1",
+      "reason": "OK"
+    },
+    "preparationMs": 4.5,
+    "events": [
+      {
+        "phase": "preflight",
+        "status": "started",
+        "ms": 1.5
+      },
+      {
+        "phase": "availability",
+        "status": "started",
+        "ms": 2
+      },
+      {
+        "phase": "availability",
+        "status": "fulfilled",
+        "ms": 3.4
+      },
+      {
+        "phase": "session_create",
+        "status": "started",
+        "ms": 3.4
+      },
+      {
+        "phase": "session_create",
+        "status": "fulfilled",
+        "ms": 9316.9
+      },
+      {
+        "phase": "preflight",
+        "status": "fulfilled",
+        "ms": 9329
+      },
+      {
+        "phase": "sdk_dispatch",
+        "status": "started",
+        "ms": 9329.2
+      },
+      {
+        "phase": "sdk_session_generation",
+        "status": "started",
+        "ms": 9329.2
+      },
+      {
+        "phase": "underlying_settled",
+        "status": "fulfilled",
+        "ms": 18456.7
+      },
+      {
+        "phase": "sdk_session_generation",
+        "status": "fulfilled",
+        "ms": 18457.1
+      },
+      {
+        "phase": "validation",
+        "status": "started",
+        "ms": 18457.1
+      },
+      {
+        "phase": "validation",
+        "status": "fulfilled",
+        "ms": 18461.1
+      },
+      {
+        "phase": "persist",
+        "status": "started",
+        "ms": 18461.1
+      },
+      {
+        "phase": "persist",
+        "status": "fulfilled",
+        "ms": 18467.6
+      },
+      {
+        "phase": "app_terminal",
+        "status": "complete",
+        "ms": 18467.7
+      }
+    ]
+  },
+  "utility": "VALID_OTHER_CHECK_REVIEW_REQUIRED",
+  "serverStoredAt": "2026-11-26T05:34:19.619Z"
+}

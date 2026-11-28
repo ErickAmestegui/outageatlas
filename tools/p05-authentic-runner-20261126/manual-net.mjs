@@ -1,0 +1,1 @@
+export const getState=()=>fetch('/manual/state',{cache:'no-store'}).then(r=>r.json());export const post=async(_,x)=>{const r=await fetch('/manual/record',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(x)});if(!r.ok)throw Error('NOT_STORED');return r.json();};

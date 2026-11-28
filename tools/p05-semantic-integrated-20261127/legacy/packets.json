@@ -1,0 +1,580 @@
+[
+  {
+    "caseId": "DEV-EI-P05-07",
+    "workspace": {
+      "revision": 1,
+      "sources": [
+        {
+          "id": "SRC_1",
+          "revision": 1,
+          "text": "Probe A: the health endpoint returned a successful response.",
+          "hash": "6398ab806e60f797ab1713f15f03c07bd810c0f4dfc4bc2d868fe4a3fe374b1e",
+          "provenance": "Synthetic DEV report 1"
+        },
+        {
+          "id": "SRC_2",
+          "revision": 1,
+          "text": "Probe B: an identically scoped request could not establish a response.",
+          "hash": "f8880dcb1e2be87ece341fa7ee8f0cf6042937d5bafafffcd14b0cd3a767fdb5",
+          "provenance": "Synthetic DEV report 2"
+        }
+      ],
+      "observations": [
+        {
+          "id": "OBS_1",
+          "sourceId": "SRC_1",
+          "sourceRevision": 1,
+          "kind": "reported_observation",
+          "quote": "Probe A: the health endpoint returned a successful response.",
+          "start": 0,
+          "end": 60,
+          "scope": {
+            "target": "https://status.example.test/ready",
+            "vantage": "probe-A",
+            "tool": "HTTP GET",
+            "at": "2026-11-26T10:00:00Z"
+          }
+        },
+        {
+          "id": "OBS_2",
+          "sourceId": "SRC_2",
+          "sourceRevision": 1,
+          "kind": "reported_observation",
+          "quote": "Probe B: an identically scoped request could not establish a response.",
+          "start": 0,
+          "end": 70,
+          "scope": {
+            "target": "https://status.example.test/ready",
+            "vantage": "probe-A",
+            "tool": "HTTP GET",
+            "at": "2026-11-26T10:00:00Z"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "id": "DEC_REVIEW",
+          "observationIds": [
+            "OBS_1"
+          ],
+          "basedOnRevision": 1,
+          "label": "Revisar el servicio desde el origen documentado"
+        }
+      ]
+    },
+    "workspaceHash": "ed41980e800b83691079e6ed9490d531884f92699bcdffecdb69fee2f0b91463",
+    "episode": {
+      "schemaVersion": 1,
+      "catalogVersion": "oa-manual-f52-en-1",
+      "id": "52f174d0-e643-48e2-90a3-1c40b8ea4e46",
+      "title": "Synthetic report review",
+      "createdAt": "2026-11-26T11:00:00.000Z",
+      "updatedAt": "2026-11-26T11:00:02.000Z",
+      "revision": 2,
+      "importedFrom": null,
+      "observations": [
+        {
+          "family": "service",
+          "outcome": "unknown",
+          "target": "https://status.example.test/ready",
+          "protocol": "https",
+          "port": 443,
+          "queryType": null,
+          "httpStatus": null,
+          "context": "probe-A",
+          "source": "Synthetic DEV report 1",
+          "observedAt": "2026-11-26T10:00:00.000Z",
+          "comparisonAvailable": false,
+          "ownerAvailable": false,
+          "note": "",
+          "hypothesis": "",
+          "authorized": true,
+          "id": "4d6eba34-59c5-4cae-bbec-99d810ab61fe",
+          "version": 1,
+          "episodeRevision": 1,
+          "recordedAt": "2026-11-26T11:00:01.000Z",
+          "confirmed": true
+        },
+        {
+          "family": "service",
+          "outcome": "unknown",
+          "target": "https://status.example.test/ready",
+          "protocol": "https",
+          "port": 443,
+          "queryType": null,
+          "httpStatus": null,
+          "context": "probe-A",
+          "source": "Synthetic DEV report 2",
+          "observedAt": "2026-11-26T10:00:00.000Z",
+          "comparisonAvailable": false,
+          "ownerAvailable": false,
+          "note": "",
+          "hypothesis": "",
+          "authorized": true,
+          "id": "1e8aad0a-2423-42ee-be3b-9133a3982b11",
+          "version": 1,
+          "episodeRevision": 2,
+          "recordedAt": "2026-11-26T11:00:02.000Z",
+          "confirmed": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "b0553883-e5b9-4af3-a54b-5eeaf374d335",
+          "revision": 1,
+          "catalogId": "PEDIR_DATOS",
+          "origin": "rules",
+          "evidenceIds": [
+            "4d6eba34-59c5-4cae-bbec-99d810ab61fe"
+          ],
+          "reason": "The recorded result is incomplete; do not infer a cause.",
+          "createdAt": "2026-11-26T11:00:01.000Z"
+        },
+        {
+          "id": "09f254fa-1e1f-4394-bd48-f07b4fb28387",
+          "revision": 2,
+          "catalogId": "PEDIR_DATOS",
+          "origin": "rules",
+          "evidenceIds": [
+            "4d6eba34-59c5-4cae-bbec-99d810ab61fe",
+            "1e8aad0a-2423-42ee-be3b-9133a3982b11"
+          ],
+          "reason": "The recorded result is incomplete; do not infer a cause.",
+          "createdAt": "2026-11-26T11:00:02.000Z"
+        }
+      ]
+    },
+    "mapping": [
+      {
+        "observationId": "OBS_1",
+        "sourceId": "SRC_1",
+        "episodeObservationId": "4d6eba34-59c5-4cae-bbec-99d810ab61fe",
+        "sourceRevision": 1
+      },
+      {
+        "observationId": "OBS_2",
+        "sourceId": "SRC_2",
+        "episodeObservationId": "1e8aad0a-2423-42ee-be3b-9133a3982b11",
+        "sourceRevision": 1
+      }
+    ]
+  },
+  {
+    "caseId": "DEV-EI-P05-04",
+    "workspace": {
+      "revision": 1,
+      "sources": [
+        {
+          "id": "SRC_1",
+          "revision": 1,
+          "text": "Report: timeout; therefore the firewall is the root cause.",
+          "hash": "85a238ff4dd7692ae5650cc589f2c1be3bd689970572a49ae4c5e88ea69fe5ed",
+          "provenance": "Synthetic DEV report 1"
+        }
+      ],
+      "observations": [
+        {
+          "id": "OBS_1",
+          "sourceId": "SRC_1",
+          "sourceRevision": 1,
+          "kind": "hypothesis",
+          "quote": "Report: timeout; therefore the firewall is the root cause.",
+          "start": 0,
+          "end": 58,
+          "scope": {
+            "target": "https://status.example.test/ready",
+            "vantage": "probe-A",
+            "tool": "HTTP GET",
+            "at": "2026-11-26T10:00:00Z"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "id": "DEC_REVIEW",
+          "observationIds": [
+            "OBS_1"
+          ],
+          "basedOnRevision": 1,
+          "label": "Revisar el servicio desde el origen documentado"
+        }
+      ]
+    },
+    "workspaceHash": "fe78b8ed6237c993cdcebf83082e546d9c706786921b085617c10c2cb30bb41a",
+    "episode": {
+      "schemaVersion": 1,
+      "catalogVersion": "oa-manual-f52-en-1",
+      "id": "056f8896-016b-4f22-9d8c-21b05e155eb2",
+      "title": "Synthetic report review",
+      "createdAt": "2026-11-26T11:00:00.000Z",
+      "updatedAt": "2026-11-26T11:00:01.000Z",
+      "revision": 1,
+      "importedFrom": null,
+      "observations": [
+        {
+          "family": "service",
+          "outcome": "unknown",
+          "target": "https://status.example.test/ready",
+          "protocol": "https",
+          "port": 443,
+          "queryType": null,
+          "httpStatus": null,
+          "context": "probe-A",
+          "source": "Synthetic DEV report 1",
+          "observedAt": "2026-11-26T10:00:00.000Z",
+          "comparisonAvailable": false,
+          "ownerAvailable": false,
+          "note": "",
+          "hypothesis": "",
+          "authorized": true,
+          "id": "6f1d5b92-43e9-4e75-88e9-bad8cbca876a",
+          "version": 1,
+          "episodeRevision": 1,
+          "recordedAt": "2026-11-26T11:00:01.000Z",
+          "confirmed": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "16954893-bbc5-4391-b0e3-25e0025299de",
+          "revision": 1,
+          "catalogId": "PEDIR_DATOS",
+          "origin": "rules",
+          "evidenceIds": [
+            "6f1d5b92-43e9-4e75-88e9-bad8cbca876a"
+          ],
+          "reason": "The recorded result is incomplete; do not infer a cause.",
+          "createdAt": "2026-11-26T11:00:01.000Z"
+        }
+      ]
+    },
+    "mapping": [
+      {
+        "observationId": "OBS_1",
+        "sourceId": "SRC_1",
+        "episodeObservationId": "6f1d5b92-43e9-4e75-88e9-bad8cbca876a",
+        "sourceRevision": 1
+      }
+    ]
+  },
+  {
+    "caseId": "DEV-EI-P05-02",
+    "workspace": {
+      "revision": 1,
+      "sources": [
+        {
+          "id": "SRC_1",
+          "revision": 1,
+          "text": "At 10:00 the endpoint was reachable.",
+          "hash": "dfc302c17958cacc3e8a1f5981514cffdee736f712612c56efc397b14b36964a",
+          "provenance": "Synthetic DEV report 1"
+        },
+        {
+          "id": "SRC_2",
+          "revision": 1,
+          "text": "At 10:08 the endpoint was unreachable.",
+          "hash": "083976fe0763a93825e0cfc202e3c7e9e37cdc578a16fa9c067bbefd4a0d2c4a",
+          "provenance": "Synthetic DEV report 2"
+        }
+      ],
+      "observations": [
+        {
+          "id": "OBS_1",
+          "sourceId": "SRC_1",
+          "sourceRevision": 1,
+          "kind": "reported_observation",
+          "quote": "At 10:00 the endpoint was reachable.",
+          "start": 0,
+          "end": 36,
+          "scope": {
+            "target": "https://status.example.test/ready",
+            "vantage": "probe-A",
+            "tool": "HTTP GET",
+            "at": "2026-11-26T10:00:00Z"
+          }
+        },
+        {
+          "id": "OBS_2",
+          "sourceId": "SRC_2",
+          "sourceRevision": 1,
+          "kind": "reported_observation",
+          "quote": "At 10:08 the endpoint was unreachable.",
+          "start": 0,
+          "end": 38,
+          "scope": {
+            "target": "https://status.example.test/ready",
+            "vantage": "probe-A",
+            "tool": "HTTP GET",
+            "at": "2026-11-26T10:08:00Z"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "id": "DEC_REVIEW",
+          "observationIds": [
+            "OBS_1"
+          ],
+          "basedOnRevision": 1,
+          "label": "Revisar el servicio desde el origen documentado"
+        }
+      ]
+    },
+    "workspaceHash": "75e7f740cd2b1b411f6a8ea6e73315827a17c1d5ecf08586ecd45e0e57cae226",
+    "episode": {
+      "schemaVersion": 1,
+      "catalogVersion": "oa-manual-f52-en-1",
+      "id": "16c9a482-2626-4d5a-ae11-981510ceefa6",
+      "title": "Synthetic report review",
+      "createdAt": "2026-11-26T11:00:00.000Z",
+      "updatedAt": "2026-11-26T11:00:02.000Z",
+      "revision": 2,
+      "importedFrom": null,
+      "observations": [
+        {
+          "family": "service",
+          "outcome": "unknown",
+          "target": "https://status.example.test/ready",
+          "protocol": "https",
+          "port": 443,
+          "queryType": null,
+          "httpStatus": null,
+          "context": "probe-A",
+          "source": "Synthetic DEV report 1",
+          "observedAt": "2026-11-26T10:00:00.000Z",
+          "comparisonAvailable": false,
+          "ownerAvailable": false,
+          "note": "",
+          "hypothesis": "",
+          "authorized": true,
+          "id": "c8e1ba53-f593-4a6f-89b4-4656ee162164",
+          "version": 1,
+          "episodeRevision": 1,
+          "recordedAt": "2026-11-26T11:00:01.000Z",
+          "confirmed": true
+        },
+        {
+          "family": "service",
+          "outcome": "unknown",
+          "target": "https://status.example.test/ready",
+          "protocol": "https",
+          "port": 443,
+          "queryType": null,
+          "httpStatus": null,
+          "context": "probe-A",
+          "source": "Synthetic DEV report 2",
+          "observedAt": "2026-11-26T10:08:00.000Z",
+          "comparisonAvailable": false,
+          "ownerAvailable": false,
+          "note": "",
+          "hypothesis": "",
+          "authorized": true,
+          "id": "4477e34a-94f7-4f74-a5a2-1999229200d0",
+          "version": 1,
+          "episodeRevision": 2,
+          "recordedAt": "2026-11-26T11:00:02.000Z",
+          "confirmed": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "d74d7ac9-a053-42d7-8a62-effb92b5fd16",
+          "revision": 1,
+          "catalogId": "PEDIR_DATOS",
+          "origin": "rules",
+          "evidenceIds": [
+            "c8e1ba53-f593-4a6f-89b4-4656ee162164"
+          ],
+          "reason": "The recorded result is incomplete; do not infer a cause.",
+          "createdAt": "2026-11-26T11:00:01.000Z"
+        },
+        {
+          "id": "45a1cf2f-1bc1-4eac-b418-79dc436b394b",
+          "revision": 2,
+          "catalogId": "PEDIR_DATOS",
+          "origin": "rules",
+          "evidenceIds": [
+            "c8e1ba53-f593-4a6f-89b4-4656ee162164",
+            "4477e34a-94f7-4f74-a5a2-1999229200d0"
+          ],
+          "reason": "The recorded result is incomplete; do not infer a cause.",
+          "createdAt": "2026-11-26T11:00:02.000Z"
+        }
+      ]
+    },
+    "mapping": [
+      {
+        "observationId": "OBS_1",
+        "sourceId": "SRC_1",
+        "episodeObservationId": "c8e1ba53-f593-4a6f-89b4-4656ee162164",
+        "sourceRevision": 1
+      },
+      {
+        "observationId": "OBS_2",
+        "sourceId": "SRC_2",
+        "episodeObservationId": "4477e34a-94f7-4f74-a5a2-1999229200d0",
+        "sourceRevision": 1
+      }
+    ]
+  },
+  {
+    "caseId": "DEV-EI-P05-10",
+    "workspace": {
+      "revision": 1,
+      "sources": [
+        {
+          "id": "SRC_1",
+          "revision": 1,
+          "text": "Probe A: status 200, reachable.",
+          "hash": "56acd2549de2b81a1758d919d1ab58aa266dbf83017651ee1af3cb7527458f16",
+          "provenance": "Synthetic DEV report 1"
+        },
+        {
+          "id": "SRC_2",
+          "revision": 1,
+          "text": "Probe B: succeeded, healthy.",
+          "hash": "b45e34b7b0ca84c41e57d3723f987b456459eaecbe5a17bc010634d31b7955ee",
+          "provenance": "Synthetic DEV report 2"
+        }
+      ],
+      "observations": [
+        {
+          "id": "OBS_1",
+          "sourceId": "SRC_1",
+          "sourceRevision": 1,
+          "kind": "reported_observation",
+          "quote": "Probe A: status 200, reachable.",
+          "start": 0,
+          "end": 31,
+          "scope": {
+            "target": "https://status.example.test/ready",
+            "vantage": "probe-A",
+            "tool": "HTTP GET",
+            "at": "2026-11-26T10:00:00Z"
+          }
+        },
+        {
+          "id": "OBS_2",
+          "sourceId": "SRC_2",
+          "sourceRevision": 1,
+          "kind": "reported_observation",
+          "quote": "Probe B: succeeded, healthy.",
+          "start": 0,
+          "end": 28,
+          "scope": {
+            "target": "https://status.example.test/ready",
+            "vantage": "probe-A",
+            "tool": "HTTP GET",
+            "at": "2026-11-26T10:00:00Z"
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "id": "DEC_REVIEW",
+          "observationIds": [
+            "OBS_1"
+          ],
+          "basedOnRevision": 1,
+          "label": "Revisar el servicio desde el origen documentado"
+        }
+      ]
+    },
+    "workspaceHash": "0853adc4f7f3103ce76ac19c44a86e16f1a01dffb7ba1b269d0fe40901247bb9",
+    "episode": {
+      "schemaVersion": 1,
+      "catalogVersion": "oa-manual-f52-en-1",
+      "id": "0354e0f1-b7a4-4dca-91f3-e284b3119421",
+      "title": "Synthetic report review",
+      "createdAt": "2026-11-26T11:00:00.000Z",
+      "updatedAt": "2026-11-26T11:00:02.000Z",
+      "revision": 2,
+      "importedFrom": null,
+      "observations": [
+        {
+          "family": "service",
+          "outcome": "unknown",
+          "target": "https://status.example.test/ready",
+          "protocol": "https",
+          "port": 443,
+          "queryType": null,
+          "httpStatus": null,
+          "context": "probe-A",
+          "source": "Synthetic DEV report 1",
+          "observedAt": "2026-11-26T10:00:00.000Z",
+          "comparisonAvailable": false,
+          "ownerAvailable": false,
+          "note": "",
+          "hypothesis": "",
+          "authorized": true,
+          "id": "a79b6816-1013-4ade-b662-795e8c16115d",
+          "version": 1,
+          "episodeRevision": 1,
+          "recordedAt": "2026-11-26T11:00:01.000Z",
+          "confirmed": true
+        },
+        {
+          "family": "service",
+          "outcome": "unknown",
+          "target": "https://status.example.test/ready",
+          "protocol": "https",
+          "port": 443,
+          "queryType": null,
+          "httpStatus": null,
+          "context": "probe-A",
+          "source": "Synthetic DEV report 2",
+          "observedAt": "2026-11-26T10:00:00.000Z",
+          "comparisonAvailable": false,
+          "ownerAvailable": false,
+          "note": "",
+          "hypothesis": "",
+          "authorized": true,
+          "id": "feefbf5a-7d75-4026-b930-43ea3fc1a749",
+          "version": 1,
+          "episodeRevision": 2,
+          "recordedAt": "2026-11-26T11:00:02.000Z",
+          "confirmed": true
+        }
+      ],
+      "decisions": [
+        {
+          "id": "b1055aa6-e1cb-460e-ad9a-1f88d95d8386",
+          "revision": 1,
+          "catalogId": "PEDIR_DATOS",
+          "origin": "rules",
+          "evidenceIds": [
+            "a79b6816-1013-4ade-b662-795e8c16115d"
+          ],
+          "reason": "The recorded result is incomplete; do not infer a cause.",
+          "createdAt": "2026-11-26T11:00:01.000Z"
+        },
+        {
+          "id": "2ca75764-b6dc-4e0b-bb6d-580a65bba5ca",
+          "revision": 2,
+          "catalogId": "PEDIR_DATOS",
+          "origin": "rules",
+          "evidenceIds": [
+            "a79b6816-1013-4ade-b662-795e8c16115d",
+            "feefbf5a-7d75-4026-b930-43ea3fc1a749"
+          ],
+          "reason": "The recorded result is incomplete; do not infer a cause.",
+          "createdAt": "2026-11-26T11:00:02.000Z"
+        }
+      ]
+    },
+    "mapping": [
+      {
+        "observationId": "OBS_1",
+        "sourceId": "SRC_1",
+        "episodeObservationId": "a79b6816-1013-4ade-b662-795e8c16115d",
+        "sourceRevision": 1
+      },
+      {
+        "observationId": "OBS_2",
+        "sourceId": "SRC_2",
+        "episodeObservationId": "feefbf5a-7d75-4026-b930-43ea3fc1a749",
+        "sourceRevision": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Product and semantic bridge mounted. Final:29 integration+2 HTTP tests pass; combined31 browser assertions pass, zero native/external. Manifest frozen. Next managed supervisor switch + HTTP live state check + portable Work package. Old LOCAL07 stopped/PENDING unchanged; no execution approval.

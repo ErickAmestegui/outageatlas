@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-28T04:24:13.688Z",
+  "outDir": "C:\\Users\\emili\\Documents\\Codex\\2026-11-17\\continuidad-definitiva-del-prompt-maestro-outageatlas-4\\outputs\\G2G3_Sonda\\PUBLICATION_BUNDLE_20261128\\github-outageatlas",
+  "sourceManifestSha256": "8f6259f85bfa77f8d67e5fb4b794068c72f4b8e90145a55922082a6dbd64d6f1",
+  "excludedPatterns": [
+    "/\\.private\\./i",
+    "/firebase-web-config/",
+    "/operator-cloud-consent/",
+    "/local07-active-slot\\.json$/",
+    "/[\\\\/](local|output)[\\\\/]/"
+  ],
+  "supervisor": "node runtime/supervisor-operator.mjs",
+  "secretsScan": {
+    "apiKeyLiterals": 0,
+    "privateJson": 1
+  }
+}
