@@ -33,7 +33,7 @@ node --test integrated.test.mjs product-mount.test.mjs
 
 ## Source integrity (frozen)
 
-> Publication note: the live runtime has moved past this frozen pin while parallel work is in progress. See `RELEASE_PIN_STATUS.md` before publishing; the judge workflow below is unaffected.
+> This public repo is the **#BuildHybridAI 2026** jury build. Competitive staging manifest `8f6259f85bfa77f8d67e5fb4b794068c72f4b8e90145a55922082a6dbd64d6f1` — design freeze reference `98a84c99497420a7bf2114940fca74dc21c86ffadc7991d4d2f10bc3d956bb81`. See upstream `REQUIREMENT_STATUS.md` for Gemini Nano 4 honesty (no fabricated compliance).
 
 | Item | SHA-256 |
 | --- | --- |
@@ -78,4 +78,6 @@ MIT — see `LICENSE` in the portable package (2026 OutageAtlas contributors).
 
 ## Publication
 
-No public Git push, YouTube upload or Devpost submission is included in this preparation. Those steps require separate explicit authorization.
+- **Repo:** https://github.com/ErickAmestegui/outageatlas (public, MIT)
+- **Demo video:** contest YouTube link on Devpost when submitted; local file `OUTAGEATLAS_DEMO_FINAL.mp4` in release assets when published
+- **Devpost:** [#BuildHybridAI 2026](https://firebasehybridaihackathon.devpost.com/) — see project page for final links
